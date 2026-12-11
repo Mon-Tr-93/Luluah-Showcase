@@ -18,3 +18,7 @@ Python · python-telegram-bot · OpenAI · PostgreSQL · Render.
 Luluah is a private bot. The source code is private.
 
 Luluah helps you organize your medications. It doesn't replace your doctor or pharmacist.
+
+---
+
+🗂️ [See all my projects](https://montr.mobserver.dev) · [GitHub profile](https://github.com/Mon-Tr-93)
