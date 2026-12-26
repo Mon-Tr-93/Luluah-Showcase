@@ -21,4 +21,4 @@ Luluah helps you organize your medications. It doesn't replace your doctor or ph
 
 ---
 
-[See all my projects](https://montr.mobserver.dev) · [GitHub profile](https://github.com/Mon-Tr-93)
+[See all my projects](https://portfolio.mobserver.dev) · [GitHub profile](https://github.com/Mon-Tr-93)
